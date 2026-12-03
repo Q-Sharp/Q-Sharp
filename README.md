@@ -6,6 +6,8 @@ I build web applications, desktop tools and bots on .NET, and the CI/CD pipeline
 
 <img src="koi/koi.gif" width="256" alt="Pixel-art koi, redrawn every night from my public GitHub activity" />
 
+[![Tokscale Stats](https://tokscale.ai/api/embed/Q-Sharp/svg?template=blueprint&color=halloween&graph=1&tokens=full&cost=full)](https://tokscale.ai/u/Q-Sharp)
+
 # 💻 Tech Stack
 
 **Languages**
